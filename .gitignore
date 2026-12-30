@@ -1,0 +1,12 @@
+/data/*.sqlite*
+/data/*.db*
+/data/*.bin
+*.key
+*.pem
+*.local.json
+.env
+/.vscode/
+/.idea/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
